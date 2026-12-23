@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/figtree';
+@custom-variant dark (&:where([data-tema=oscuro], [data-tema=oscuro] *));
+@theme inline {
+  --font-sans: 'Figtree Variable', system-ui, sans-serif;
+  --color-fondo: var(--fondo); --color-tarjeta: var(--tarjeta); --color-suave: var(--suave);
+  --color-tinta: var(--tinta); --color-gris: var(--gris); --color-linea: var(--linea);
+  --color-acento: var(--acento); --color-sobre: var(--sobre); --color-acento-suave: var(--acento-suave);
+}
+:root { color-scheme: light; --fondo: #f6f5f3; --tarjeta: #fff; --suave: #efedea; --tinta: #1d1b19; --gris: #6a655f; --linea: #e4e1dc; --acento: #c7421a; --sobre: #fff; --acento-suave: #fbe9e2 }
+:root[data-tema=oscuro] { color-scheme: dark; --fondo: #131211; --tarjeta: #1e1c1b; --suave: #2a2826; --tinta: #f4f1ed; --gris: #a8a29b; --linea: #34312e; --acento: #ff8259; --sobre: #2a0d03; --acento-suave: #3a2118 }
+html { background: var(--fondo); color: var(--tinta); -webkit-tap-highlight-color: transparent; overflow-wrap: break-word }
+body { font-variant-numeric: tabular-nums; min-height: 100dvh }
+button, a, summary { touch-action: manipulation }
+button:not(:disabled), summary { cursor: pointer }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px }
+input, select { font-size: 16px } /* evita el zoom automático de iPhone */
+summary { list-style: none } summary::-webkit-details-marker { display: none }
+.aparece { animation: aparece .35s cubic-bezier(.2, .8, .2, 1) both }
+@keyframes aparece { from { opacity: 0; transform: translateY(8px) } }
+.abre { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .3s cubic-bezier(.2, .8, .2, 1), visibility .3s }
+.abre[data-abierto=true] { grid-template-rows: 1fr; visibility: visible } .abre > div { overflow: hidden; min-height: 0 }
+dialog { margin: auto auto 0; width: 100%; max-width: 32rem; max-height: 90dvh; background: var(--tarjeta); color: var(--tinta); border-radius: 28px 28px 0 0; overscroll-behavior: contain }
+dialog[open] { animation: sube .32s cubic-bezier(.2, .8, .2, 1) } dialog::backdrop { background: rgb(0 0 0 / .45) }
+@keyframes sube { from { transform: translateY(40px); opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important } }

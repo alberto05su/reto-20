@@ -1,0 +1,38 @@
+[
+  [
+    {"desayuno": "d1", "almuerzo": "a2", "merienda": "m1", "cena": "c1"},
+    {"desayuno": "d3", "almuerzo": "a1", "merienda": "m5", "cena": "c3"},
+    {"desayuno": "d1", "almuerzo": "a9", "merienda": "m2", "cena": "c2"},
+    {"desayuno": "d2", "almuerzo": "a12", "merienda": "m1", "cena": "c11"},
+    {"desayuno": "d3", "almuerzo": "a3", "merienda": "m2", "cena": "c12"},
+    {"desayuno": "d1", "almuerzo": "a7", "merienda": "m5", "cena": "c14"},
+    {"desayuno": "d7", "almuerzo": "a5", "merienda": "m7", "cena": "c5"}
+  ],
+  [
+    {"desayuno": "d5", "almuerzo": "a6", "merienda": "m8", "cena": "c7"},
+    {"desayuno": "d2", "almuerzo": "a4", "merienda": "m2", "cena": "c9"},
+    {"desayuno": "d4", "almuerzo": "a5", "merienda": "m1", "cena": "c15"},
+    {"desayuno": "d5", "almuerzo": "a7", "merienda": "m5", "cena": "c17"},
+    {"desayuno": "d7", "almuerzo": "a14", "merienda": "m2", "cena": "c6"},
+    {"desayuno": "d4", "almuerzo": "a15", "merienda": "m8", "cena": "c16"},
+    {"desayuno": "d2", "almuerzo": "a9", "merienda": "m1", "cena": "c2"}
+  ],
+  [
+    {"desayuno": "d8", "almuerzo": "a11", "merienda": "m6", "cena": "c4"},
+    {"desayuno": "d6", "almuerzo": "a1", "merienda": "m3", "cena": "c10"},
+    {"desayuno": "d3", "almuerzo": "a10", "merienda": "m5", "cena": "c2"},
+    {"desayuno": "d8", "almuerzo": "a16", "merienda": "m6", "cena": "c14"},
+    {"desayuno": "d3", "almuerzo": "a9", "merienda": "m2", "cena": "c16"},
+    {"desayuno": "d2", "almuerzo": "a12", "merienda": "m8", "cena": "c3"},
+    {"desayuno": "d1", "almuerzo": "a2", "merienda": "m5", "cena": "c11"}
+  ],
+  [
+    {"desayuno": "d2", "almuerzo": "a13", "merienda": "m7", "cena": "c9"},
+    {"desayuno": "d7", "almuerzo": "a17", "merienda": "m1", "cena": "c13"},
+    {"desayuno": "d5", "almuerzo": "a8", "merienda": "m2", "cena": "c6"},
+    {"desayuno": "d2", "almuerzo": "a4", "merienda": "m7", "cena": "c2"},
+    {"desayuno": "d7", "almuerzo": "a5", "merienda": "m5", "cena": "c12"},
+    {"desayuno": "d5", "almuerzo": "a14", "merienda": "m2", "cena": "c15"},
+    {"desayuno": "d3", "almuerzo": "a3", "merienda": "m1", "cena": "c17"}
+  ]
+]

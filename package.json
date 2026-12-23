@@ -1,0 +1,33 @@
+{
+  "name": "reto-20",
+  "version": "1.0.0",
+  "description": "Reto 20: app personal para perder grasa",
+  "scripts": {
+    "ocr": "node scripts/copiar-ocr.mjs",
+    "dev": "npm run ocr && vite --host",
+    "build": "npm run ocr && vite build",
+    "build:claude": "npm run ocr && vite build --mode claude --outDir dist-claude",
+    "preview": "vite preview --host",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "idb": "^8.0.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "private": true,
+  "type": "module"
+}
